@@ -206,7 +206,7 @@ The Docker image was deployed on an AWS EC2 instance. The general steps:
   "Height": 170,
   "Weight": 70,
   "Income_LPA": 12,
-  "Smoker": "No",
+  "Smoker": "Yes",
   "City": "Mumbai",
   "Occupation": "Software Engineer"
 }
