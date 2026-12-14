@@ -142,23 +142,23 @@ With the API container running, start the frontend from your machine:
 streamlit run frontend.py
 ```
 
-By default `frontend.py` calls `http://localhost:8000/predict`. To use the deployed API instead, change `API_URL` in `frontend.py` to `http://<your-ec2-public-ip>:8000/predict`.
+By default `frontend.py` calls `http://localhost:8000/predict`. To use the deployed API instead, change `API_URL` in `frontend.py` to `http://3.110.117.170:8000/predict`.
 
 ### 6. Pull the image from Docker Hub (optional)
 
 If the image is published on Docker Hub, anyone can run it without building:
 
 ```bash
-docker pull <dockerhub-username>/insurance-predictor:latest
-docker run -d -p 8000:8000 <dockerhub-username>/insurance-predictor:latest
+docker pull docurd20/insurance-premium-api:latest
+docker run -d -p 8000:8000 docurd20/insurance-premium-api:latest
 ```
 
 To publish your own image:
 
 ```bash
 docker login
-docker tag insurance-predictor <dockerhub-username>/insurance-predictor:latest
-docker push <dockerhub-username>/insurance-predictor:latest
+docker tag insurance-predictor docurd20/insurance-premium-api:latest
+docker push docurd20/insurance-premium-api:latest
 ```
 
 ## Deployment on AWS EC2
@@ -176,7 +176,7 @@ The Docker image was deployed on an AWS EC2 instance. The general steps:
    Log out and back in so the group change takes effect.
 3. Get the image onto the instance, either by pulling it from Docker Hub:
    ```bash
-   docker pull <dockerhub-username>/insurance-predictor:latest
+   docker pull docurd20/insurance-premium-api:latest
    ```
    or by cloning this repository and building it there:
    ```bash
@@ -189,7 +189,7 @@ The Docker image was deployed on an AWS EC2 instance. The general steps:
    docker run -d --restart unless-stopped -p 8000:8000 --name insurance-api insurance-predictor
    ```
 5. In the EC2 **Security Group**, add an inbound rule allowing **TCP port 8000**.
-6. Open `http://<ec2-public-ip>:8000/docs` in your browser.
+6. Open `http://3.110.117.170:8000/docs` in your browser.
 
 **Notes**
 
