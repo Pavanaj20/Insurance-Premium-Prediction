@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-API_URL = "http://13.201.225.223:8000/predict"
+API_URL = "http://3.110.117.170:8000/predict"
 
 st.title('Insurance Premium Category Predictor')
 
