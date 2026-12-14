@@ -121,7 +121,7 @@ docker run -d -p 8000:8000 --name insurance-api insurance-predictor
 - `-p 8000:8000` maps port 8000 of your machine to port 8000 of the container
 - `--name` gives the container a readable name
 
-Open http://localhost:8000/docs to test the API.
+Open [http://localhost:8000/docs](http://3.110.117.170:8000/docs) to test the API.
 
 ### 4. Useful Docker commands
 
