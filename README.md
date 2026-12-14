@@ -2,7 +2,7 @@
 
 An end-to-end machine learning application that predicts a customer's insurance premium category (**Low / Medium / High**) using a Random Forest classifier. The model is served through a **FastAPI** REST API, containerized with **Docker** and deployed on **AWS EC2**. A **Streamlit** frontend is included for interactive predictions.
 
-**Live API Docs:** http://3.110.117.170:8000:8000/docs
+**Live API Docs:** http://3.110.117.170:8000/docs
 
 ## Features
 
@@ -244,11 +244,6 @@ curl -X POST "http://localhost:8000/predict" \
 - **Preprocessing:** One-Hot Encoding for categorical features
 - **Evaluation:** 80/20 train-test split, high accuracy on the held-out test set
 
-## Screenshots
-
-![API Docs](screenshots/api-docs.png)
-![Streamlit App](screenshots/streamlit-app.png)
-
 ## Future Improvements
 
 - Cross-validation and hyperparameter tuning
@@ -258,4 +253,4 @@ curl -X POST "http://localhost:8000/predict" \
 
 ## Author
 
-**Pavanaj** — [GitHub](https://github.com/Pavanaj20) | [LinkedIn](<your-linkedin-url>)
+**Pavanaj** — [GitHub](https://github.com/Pavanaj20) | [LinkedIn](www.linkedin.com/in/pavanaj-inamdar-524564321)
