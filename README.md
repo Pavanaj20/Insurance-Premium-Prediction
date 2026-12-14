@@ -244,6 +244,16 @@ curl -X POST "http://localhost:8000/predict" \
 - **Preprocessing:** One-Hot Encoding for categorical features
 - **Evaluation:** 80/20 train-test split, high accuracy on the held-out test set
 
+## Screenshots
+
+### Streamlit App
+![Streamlit App](screenshots/streamlit-app1.png)
+![Streamlit App](screenshots/streamlit-app2.png)
+
+### API Docs
+![API Docs](screenshots/api-docs1.png)
+![API Docs](screenshots/api-docs2.png)
+
 ## Future Improvements
 
 - Cross-validation and hyperparameter tuning
