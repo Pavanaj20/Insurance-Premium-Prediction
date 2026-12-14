@@ -73,7 +73,7 @@ In a second terminal, start the Streamlit frontend:
 streamlit run frontend.py
 ```
 
-- API docs: http://localhost:8000/docs
+- API docs: [http://localhost:8000/docs](http://3.110.117.170:8000/docs)
 - Streamlit app: http://localhost:8501
 
 ## Run with Docker
